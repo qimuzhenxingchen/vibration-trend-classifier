@@ -27,7 +27,7 @@ def C(t,v):
  I=S.index(P);dep=0;j=I-1;ru=0
  while j>=0:
   ru=ru+1 if S[j]<=h else 0
-  if ru>=3:dep=j+3;break
+  if ru>=8:dep=j+8;break
   j-=1
  else:
   L=-1
